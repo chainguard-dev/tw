@@ -37,10 +37,11 @@ Every finding body starts with one tag.
   head that proves it. A Blocking that cannot state its failure scenario is at
   most a Question.
 - `**Question:**` Severity `low`. Something the author must answer, posted
-  inline on the closest changed line. The summary is not shown on the pull
-  request, so a question left there reaches nobody.
-- `**Pre-existing:**` Set `pre_existing` to true, only for lines outside the
-  diff. At most one per pull request, listing every instance.
+  inline on the closest changed line. The summary has no thread the
+  author can reply to, so a question left there goes unanswered.
+- `**Pre-existing:**` Set `pre_existing` to true for a problem the change
+  did not introduce but that bears on it, on the nearest diff line. At
+  most one per pull request, listing every instance.
 
 Not posted: style, wording, naming, comment accuracy, formatting `yam` or
 `shellcheck` already enforce, and similar. Promote an observation to a
