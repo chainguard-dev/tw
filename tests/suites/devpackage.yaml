@@ -3,9 +3,9 @@ name: Dev package pipeline validation tests
 description: Test suite for test/tw/devpackage pipeline
 
 testcases:
-  - name: Valid dev package zlib-dev with default prefix
-    description: Verify devpackage pipeline passes for zlib-dev with headers under /usr
-    package: zlib-dev
+  - name: Valid dev package xz-dev with default prefix
+    description: Verify devpackage pipeline passes for xz-dev with headers under /usr
+    package: xz-dev
     pipelines:
       - uses: test/tw/devpackage
     expect_pass: true
